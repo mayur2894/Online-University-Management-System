@@ -46,5 +46,16 @@ public class AdminService {
     public List<Course> getCourses(){
         return courseRepository.findAll();
     }
-
+    
+    public void deleteStudent(Long id){
+        studentRepository.deleteById(id);
+    }
+    
+    public void deleteTeacher(Long id){
+        teacherRepository.deleteById(id);
+    }
+    
+    public void deleteCourse(Long id){
+        courseRepository.deleteById(id);
+    }
 }
